@@ -1,0 +1,3 @@
+[submodule "external/Bonxai"]
+	path = external/Bonxai
+	url = https://github.com/facontidavide/Bonxai.git
